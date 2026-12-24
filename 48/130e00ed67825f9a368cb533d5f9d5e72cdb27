@@ -1,0 +1,46 @@
+knowledge/账号与会员.md
+  s_981f8deaaf9c16::t_d3d191693f4a67 1-28
+retriever.py
+  s_981f8deaaf9c16::t_3228ca8c1f31d9 1-52,54-62,71-73,75-77,79-80,92-95,98-106
+  s_981f8deaaf9c16::t_3fc1ae8d7271c5 81,87-89
+  s_981f8deaaf9c16::t_f036acda37a113 82-86
+  s_981f8deaaf9c16::t_631589013a2efb 90-91,96-97
+  s_981f8deaaf9c16::t_5ca2f97f4ac946 74
+  s_981f8deaaf9c16::t_408ffdf87f4da9 78
+  s_981f8deaaf9c16::t_4962e39a22392b 53,63-70
+app.py
+  s_981f8deaaf9c16::t_76318ebf9f9cef 16,18-27
+  s_981f8deaaf9c16::t_ac795b435e70d5 1-15,17,28-57,59-62,64-94
+  s_981f8deaaf9c16::t_538976bafe3367 63
+  s_981f8deaaf9c16::t_04a69e14ec0d35 58
+knowledge/物流配送.md
+  s_981f8deaaf9c16::t_a4e2ce57c64c1c 1-23
+static/index.html
+  s_981f8deaaf9c16::t_9fa6b8e22f548e 1-104
+.env.example
+  s_981f8deaaf9c16::t_f050788acfc1d0 1-7
+.gitignore
+  s_981f8deaaf9c16::t_d540dc5222d27d 1-4
+requirements.txt
+  s_981f8deaaf9c16::t_852d9f66f195ee 1-5
+knowledge/售后政策.md
+  s_981f8deaaf9c16::t_28e16409c1f331 1-28
+README.md
+  s_981f8deaaf9c16::t_7d63a57b2d0890 1-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "48130e00ed67825f9a368cb533d5f9d5e72cdb27",
+  "prompts": {},
+  "sessions": {
+    "s_981f8deaaf9c16": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "91d5ed79-5714-4f2d-b92f-ffae38840b82",
+        "model": "GLM-5.3"
+      },
+      "human_author": "chenzhipeng50 <chenzhipeng50@jd.com>"
+    }
+  }
+}
